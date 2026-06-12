@@ -1,0 +1,352 @@
+[2026-04-23 10:16:11] [SYSTEM] 🚀 Iniciando procesamiento ZIP → PDF
+[2026-04-23 10:16:11] [SYNC] Origen: storage\zip
+[2026-04-23 10:16:11] [SYNC] Destino: C:\dian\zip
+[2026-04-23 10:16:11] [SYSTEM] 📦 ZIPs encontrados en destino: 10
+[2026-04-23 10:16:11] [ZIP] [1/10] ➡️ 099a25e2096c360c894eb0c849dcfc1399ba6c5cde0abda096c307e8d84655901a5181816cc51bea9638fa1554994f98.zip
+[2026-04-23 10:16:11] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:16:11] [UNZIP] ✔ Extraído: 099a25e2096c360c894eb0c849dcfc1399ba6c5cde0abda096c307e8d84655901a5181816cc51bea9638fa1554994f98.zip
+[2026-04-23 10:16:11] [STORE] 📦 PDF → iva_sin_iva: 099a25e2096c360c894eb0c849dcfc1399ba6c5cde0abda096c307e8d84655901a5181816cc51bea9638fa1554994f98.pdf
+[2026-04-23 10:16:11] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:16:11] [ZIP] 📦 PDFs guardados: 1
+[2026-04-23 10:16:11] [CLEAN] 🧹 Carpeta eliminada: C:\dian\temp\099a25e2096c360c894eb0c84
+[2026-04-23 10:16:11] [ZIP] ⏱ Tiempo ZIP: 0.04s
+[2026-04-23 10:16:11] [ZIP] [2/10] ➡️ 17b6fc56e5ac0a01c1682d5222809a992a89fad88089c5bc1c4eb11153b212006adebc020e83cb544e3aff02968978e5.zip
+[2026-04-23 10:16:11] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:16:11] [UNZIP] ✔ Extraído: 17b6fc56e5ac0a01c1682d5222809a992a89fad88089c5bc1c4eb11153b212006adebc020e83cb544e3aff02968978e5.zip
+[2026-04-23 10:16:11] [STORE] 📦 PDF → iva_sin_iva: 17b6fc56e5ac0a01c1682d5222809a992a89fad88089c5bc1c4eb11153b212006adebc020e83cb544e3aff02968978e5.pdf
+[2026-04-23 10:16:11] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:16:11] [ZIP] 📦 PDFs guardados: 1
+[2026-04-23 10:16:11] [CLEAN] 🧹 Carpeta eliminada: C:\dian\temp\17b6fc56e5ac0a01c1682d522
+[2026-04-23 10:16:11] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:16:11] [ZIP] [3/10] ➡️ 1e64e47c435d4059eb69e7447b0a7b498b9812bf95630b1423b8d365019524563f94db44771caabf0e152104a751f4f5.zip
+[2026-04-23 10:16:11] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:16:11] [UNZIP] ✔ Extraído: 1e64e47c435d4059eb69e7447b0a7b498b9812bf95630b1423b8d365019524563f94db44771caabf0e152104a751f4f5.zip
+[2026-04-23 10:16:11] [STORE] 📦 PDF → iva_sin_iva: 1e64e47c435d4059eb69e7447b0a7b498b9812bf95630b1423b8d365019524563f94db44771caabf0e152104a751f4f5.pdf
+[2026-04-23 10:16:11] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:16:11] [ZIP] 📦 PDFs guardados: 1
+[2026-04-23 10:16:11] [CLEAN] 🧹 Carpeta eliminada: C:\dian\temp\1e64e47c435d4059eb69e7447
+[2026-04-23 10:16:11] [ZIP] ⏱ Tiempo ZIP: 0.04s
+[2026-04-23 10:16:11] [ZIP] [4/10] ➡️ 49640851db0b9ca9da177b4e639712815a051c78e7d5b398382d7b3a0555cd5bd48a38067b5cbb93684488a2dedee596.zip
+[2026-04-23 10:16:11] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:16:11] [UNZIP] ✔ Extraído: 49640851db0b9ca9da177b4e639712815a051c78e7d5b398382d7b3a0555cd5bd48a38067b5cbb93684488a2dedee596.zip
+[2026-04-23 10:16:11] [STORE] 📦 PDF → iva_sin_iva: 49640851db0b9ca9da177b4e639712815a051c78e7d5b398382d7b3a0555cd5bd48a38067b5cbb93684488a2dedee596.pdf
+[2026-04-23 10:16:11] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:16:11] [ZIP] 📦 PDFs guardados: 1
+[2026-04-23 10:16:11] [CLEAN] 🧹 Carpeta eliminada: C:\dian\temp\49640851db0b9ca9da177b4e6
+[2026-04-23 10:16:11] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:16:11] [ZIP] [5/10] ➡️ 65be35e6c5c457ea9af956527d2b104695b48a17b900785b754df6aaa09e08cc3b5ecd15796a5727f8baa4bf4e31dd64.zip
+[2026-04-23 10:16:11] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:16:11] [UNZIP] ✔ Extraído: 65be35e6c5c457ea9af956527d2b104695b48a17b900785b754df6aaa09e08cc3b5ecd15796a5727f8baa4bf4e31dd64.zip
+[2026-04-23 10:16:11] [STORE] 📦 PDF → iva_sin_iva: 65be35e6c5c457ea9af956527d2b104695b48a17b900785b754df6aaa09e08cc3b5ecd15796a5727f8baa4bf4e31dd64.pdf
+[2026-04-23 10:16:11] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:16:11] [ZIP] 📦 PDFs guardados: 1
+[2026-04-23 10:16:11] [CLEAN] 🧹 Carpeta eliminada: C:\dian\temp\65be35e6c5c457ea9af956527
+[2026-04-23 10:16:11] [ZIP] ⏱ Tiempo ZIP: 0.04s
+[2026-04-23 10:16:11] [ZIP] [6/10] ➡️ 8b8ab0acee981a205dadfa7fea30243139985595e2d420e3e0e5f69f8e2296f737d3640b1a103821cf824178dd323d0f.zip
+[2026-04-23 10:16:11] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:16:11] [UNZIP] ✔ Extraído: 8b8ab0acee981a205dadfa7fea30243139985595e2d420e3e0e5f69f8e2296f737d3640b1a103821cf824178dd323d0f.zip
+[2026-04-23 10:16:11] [STORE] 📦 PDF → iva_sin_iva: 8b8ab0acee981a205dadfa7fea30243139985595e2d420e3e0e5f69f8e2296f737d3640b1a103821cf824178dd323d0f.pdf
+[2026-04-23 10:16:11] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:16:11] [ZIP] 📦 PDFs guardados: 1
+[2026-04-23 10:16:11] [CLEAN] 🧹 Carpeta eliminada: C:\dian\temp\8b8ab0acee981a205dadfa7fe
+[2026-04-23 10:16:11] [ZIP] ⏱ Tiempo ZIP: 0.04s
+[2026-04-23 10:16:11] [ZIP] [7/10] ➡️ 94ce5421bfced6da8ed0c88d7692685dc8660c12a1783a9b9b25d6753d69883a2b74450b8a1c31a7675aa102c3c4a076.zip
+[2026-04-23 10:16:11] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:16:11] [UNZIP] ✔ Extraído: 94ce5421bfced6da8ed0c88d7692685dc8660c12a1783a9b9b25d6753d69883a2b74450b8a1c31a7675aa102c3c4a076.zip
+[2026-04-23 10:16:11] [STORE] 📦 PDF → iva_sin_iva: 94ce5421bfced6da8ed0c88d7692685dc8660c12a1783a9b9b25d6753d69883a2b74450b8a1c31a7675aa102c3c4a076.pdf
+[2026-04-23 10:16:11] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:16:11] [ZIP] 📦 PDFs guardados: 1
+[2026-04-23 10:16:11] [CLEAN] 🧹 Carpeta eliminada: C:\dian\temp\94ce5421bfced6da8ed0c88d7
+[2026-04-23 10:16:11] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:16:11] [ZIP] [8/10] ➡️ ac5ff700ed6d5618c44d31f32f7a5ca44a5df4f61eca5096ee0bbe5690920fdbba47b916307f38ba279a41dc8f935c9a.zip
+[2026-04-23 10:16:11] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:16:11] [UNZIP] ✔ Extraído: ac5ff700ed6d5618c44d31f32f7a5ca44a5df4f61eca5096ee0bbe5690920fdbba47b916307f38ba279a41dc8f935c9a.zip
+[2026-04-23 10:16:11] [STORE] 📦 PDF → iva_sin_iva: ac5ff700ed6d5618c44d31f32f7a5ca44a5df4f61eca5096ee0bbe5690920fdbba47b916307f38ba279a41dc8f935c9a.pdf
+[2026-04-23 10:16:11] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:16:11] [ZIP] 📦 PDFs guardados: 1
+[2026-04-23 10:16:11] [CLEAN] 🧹 Carpeta eliminada: C:\dian\temp\ac5ff700ed6d5618c44d31f32
+[2026-04-23 10:16:11] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:16:11] [ZIP] [9/10] ➡️ b8c37e39cb4587a7ffdeb01bb69265edd956bb52263fb3dd772527df4234ec74c83007ac8c489ce01cf968c32d75d081.zip
+[2026-04-23 10:16:11] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:16:11] [UNZIP] ✔ Extraído: b8c37e39cb4587a7ffdeb01bb69265edd956bb52263fb3dd772527df4234ec74c83007ac8c489ce01cf968c32d75d081.zip
+[2026-04-23 10:16:11] [STORE] 📦 PDF → iva_sin_iva: b8c37e39cb4587a7ffdeb01bb69265edd956bb52263fb3dd772527df4234ec74c83007ac8c489ce01cf968c32d75d081.pdf
+[2026-04-23 10:16:11] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:16:11] [ZIP] 📦 PDFs guardados: 1
+[2026-04-23 10:16:11] [CLEAN] 🧹 Carpeta eliminada: C:\dian\temp\b8c37e39cb4587a7ffdeb01bb
+[2026-04-23 10:16:11] [ZIP] ⏱ Tiempo ZIP: 0.04s
+[2026-04-23 10:16:11] [ZIP] [10/10] ➡️ d4e7ba82903aa439e363de7a34bd8dcc9732e82601b28694fe7614324d7c4c163fa62ebcb6449e802ad25e4197e41e00.zip
+[2026-04-23 10:16:11] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:16:11] [UNZIP] ✔ Extraído: d4e7ba82903aa439e363de7a34bd8dcc9732e82601b28694fe7614324d7c4c163fa62ebcb6449e802ad25e4197e41e00.zip
+[2026-04-23 10:16:11] [STORE] 📦 PDF → iva_sin_iva: d4e7ba82903aa439e363de7a34bd8dcc9732e82601b28694fe7614324d7c4c163fa62ebcb6449e802ad25e4197e41e00.pdf
+[2026-04-23 10:16:11] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:16:11] [ZIP] 📦 PDFs guardados: 1
+[2026-04-23 10:16:11] [CLEAN] 🧹 Carpeta eliminada: C:\dian\temp\d4e7ba82903aa439e363de7a3
+[2026-04-23 10:16:11] [ZIP] ⏱ Tiempo ZIP: 0.04s
+[2026-04-23 10:16:11] [SYSTEM] ✅ Procesamiento finalizado en 0.38s
+[2026-04-23 10:18:07] [SYSTEM] 🚀 Iniciando procesamiento ZIP → XML
+[2026-04-23 10:18:07] [SYNC] Origen: storage\zip
+[2026-04-23 10:18:07] [SYNC] Destino: C:\dian\zip
+[2026-04-23 10:18:07] [SYSTEM] 📦 ZIPs encontrados en destino: 10
+[2026-04-23 10:18:07] [ZIP] [1/10] ➡️ 099a25e2096c360c894eb0c849dcfc1399ba6c5cde0abda096c307e8d84655901a5181816cc51bea9638fa1554994f98.zip
+[2026-04-23 10:18:07] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:18:07] [UNZIP] ✔ Extraído: 099a25e2096c360c894eb0c849dcfc1399ba6c5cde0abda096c307e8d84655901a5181816cc51bea9638fa1554994f98.zip
+[2026-04-23 10:18:07] [XML] 📄 OK: 099a25e2096c360c894eb0c849dcfc1399ba6c5cde0abda096c307e8d84655901a5181816cc51bea9638fa1554994f98.xml
+[2026-04-23 10:18:07] [SAVE] 📁 Guardado en iva_0: 099a25e2096c360c894eb0c849dcfc1399ba6c5cde0abda096c307e8d84655901a5181816cc51bea9638fa1554994f98.xml
+[2026-04-23 10:18:07] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:18:07] [ZIP] ⏱ Tiempo ZIP: 0.04s
+[2026-04-23 10:18:07] [ZIP] [2/10] ➡️ 17b6fc56e5ac0a01c1682d5222809a992a89fad88089c5bc1c4eb11153b212006adebc020e83cb544e3aff02968978e5.zip
+[2026-04-23 10:18:07] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:18:07] [UNZIP] ✔ Extraído: 17b6fc56e5ac0a01c1682d5222809a992a89fad88089c5bc1c4eb11153b212006adebc020e83cb544e3aff02968978e5.zip
+[2026-04-23 10:18:07] [XML] 📄 OK: 17b6fc56e5ac0a01c1682d5222809a992a89fad88089c5bc1c4eb11153b212006adebc020e83cb544e3aff02968978e5.xml
+[2026-04-23 10:18:07] [SAVE] 📁 Guardado en iva_0: 17b6fc56e5ac0a01c1682d5222809a992a89fad88089c5bc1c4eb11153b212006adebc020e83cb544e3aff02968978e5.xml
+[2026-04-23 10:18:07] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:18:07] [ZIP] ⏱ Tiempo ZIP: 0.04s
+[2026-04-23 10:18:07] [ZIP] [3/10] ➡️ 1e64e47c435d4059eb69e7447b0a7b498b9812bf95630b1423b8d365019524563f94db44771caabf0e152104a751f4f5.zip
+[2026-04-23 10:18:07] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:18:07] [UNZIP] ✔ Extraído: 1e64e47c435d4059eb69e7447b0a7b498b9812bf95630b1423b8d365019524563f94db44771caabf0e152104a751f4f5.zip
+[2026-04-23 10:18:07] [XML] 📄 OK: 1e64e47c435d4059eb69e7447b0a7b498b9812bf95630b1423b8d365019524563f94db44771caabf0e152104a751f4f5.xml
+[2026-04-23 10:18:07] [SAVE] 📁 Guardado en iva_0: 1e64e47c435d4059eb69e7447b0a7b498b9812bf95630b1423b8d365019524563f94db44771caabf0e152104a751f4f5.xml
+[2026-04-23 10:18:07] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:18:07] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:18:07] [ZIP] [4/10] ➡️ 49640851db0b9ca9da177b4e639712815a051c78e7d5b398382d7b3a0555cd5bd48a38067b5cbb93684488a2dedee596.zip
+[2026-04-23 10:18:07] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:18:07] [UNZIP] ✔ Extraído: 49640851db0b9ca9da177b4e639712815a051c78e7d5b398382d7b3a0555cd5bd48a38067b5cbb93684488a2dedee596.zip
+[2026-04-23 10:18:07] [XML] 📄 OK: 49640851db0b9ca9da177b4e639712815a051c78e7d5b398382d7b3a0555cd5bd48a38067b5cbb93684488a2dedee596.xml
+[2026-04-23 10:18:07] [SAVE] 📁 Guardado en iva_0: 49640851db0b9ca9da177b4e639712815a051c78e7d5b398382d7b3a0555cd5bd48a38067b5cbb93684488a2dedee596.xml
+[2026-04-23 10:18:07] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:18:07] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:18:07] [ZIP] [5/10] ➡️ 65be35e6c5c457ea9af956527d2b104695b48a17b900785b754df6aaa09e08cc3b5ecd15796a5727f8baa4bf4e31dd64.zip
+[2026-04-23 10:18:07] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:18:07] [UNZIP] ✔ Extraído: 65be35e6c5c457ea9af956527d2b104695b48a17b900785b754df6aaa09e08cc3b5ecd15796a5727f8baa4bf4e31dd64.zip
+[2026-04-23 10:18:07] [XML] 📄 OK: 65be35e6c5c457ea9af956527d2b104695b48a17b900785b754df6aaa09e08cc3b5ecd15796a5727f8baa4bf4e31dd64.xml
+[2026-04-23 10:18:07] [SAVE] 📁 Guardado en iva_0: 65be35e6c5c457ea9af956527d2b104695b48a17b900785b754df6aaa09e08cc3b5ecd15796a5727f8baa4bf4e31dd64.xml
+[2026-04-23 10:18:07] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:18:07] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:18:07] [ZIP] [6/10] ➡️ 8b8ab0acee981a205dadfa7fea30243139985595e2d420e3e0e5f69f8e2296f737d3640b1a103821cf824178dd323d0f.zip
+[2026-04-23 10:18:07] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:18:07] [UNZIP] ✔ Extraído: 8b8ab0acee981a205dadfa7fea30243139985595e2d420e3e0e5f69f8e2296f737d3640b1a103821cf824178dd323d0f.zip
+[2026-04-23 10:18:07] [XML] 📄 OK: 8b8ab0acee981a205dadfa7fea30243139985595e2d420e3e0e5f69f8e2296f737d3640b1a103821cf824178dd323d0f.xml
+[2026-04-23 10:18:07] [SAVE] 📁 Guardado en iva_0: 8b8ab0acee981a205dadfa7fea30243139985595e2d420e3e0e5f69f8e2296f737d3640b1a103821cf824178dd323d0f.xml
+[2026-04-23 10:18:07] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:18:07] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:18:07] [ZIP] [7/10] ➡️ 94ce5421bfced6da8ed0c88d7692685dc8660c12a1783a9b9b25d6753d69883a2b74450b8a1c31a7675aa102c3c4a076.zip
+[2026-04-23 10:18:07] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:18:07] [UNZIP] ✔ Extraído: 94ce5421bfced6da8ed0c88d7692685dc8660c12a1783a9b9b25d6753d69883a2b74450b8a1c31a7675aa102c3c4a076.zip
+[2026-04-23 10:18:07] [XML] 📄 OK: 94ce5421bfced6da8ed0c88d7692685dc8660c12a1783a9b9b25d6753d69883a2b74450b8a1c31a7675aa102c3c4a076.xml
+[2026-04-23 10:18:07] [SAVE] 📁 Guardado en iva_0: 94ce5421bfced6da8ed0c88d7692685dc8660c12a1783a9b9b25d6753d69883a2b74450b8a1c31a7675aa102c3c4a076.xml
+[2026-04-23 10:18:07] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:18:07] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:18:07] [ZIP] [8/10] ➡️ ac5ff700ed6d5618c44d31f32f7a5ca44a5df4f61eca5096ee0bbe5690920fdbba47b916307f38ba279a41dc8f935c9a.zip
+[2026-04-23 10:18:07] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:18:07] [UNZIP] ✔ Extraído: ac5ff700ed6d5618c44d31f32f7a5ca44a5df4f61eca5096ee0bbe5690920fdbba47b916307f38ba279a41dc8f935c9a.zip
+[2026-04-23 10:18:07] [XML] 📄 OK: ac5ff700ed6d5618c44d31f32f7a5ca44a5df4f61eca5096ee0bbe5690920fdbba47b916307f38ba279a41dc8f935c9a.xml
+[2026-04-23 10:18:07] [SAVE] 📁 Guardado en iva_0: ac5ff700ed6d5618c44d31f32f7a5ca44a5df4f61eca5096ee0bbe5690920fdbba47b916307f38ba279a41dc8f935c9a.xml
+[2026-04-23 10:18:07] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:18:07] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:18:07] [ZIP] [9/10] ➡️ b8c37e39cb4587a7ffdeb01bb69265edd956bb52263fb3dd772527df4234ec74c83007ac8c489ce01cf968c32d75d081.zip
+[2026-04-23 10:18:07] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:18:07] [UNZIP] ✔ Extraído: b8c37e39cb4587a7ffdeb01bb69265edd956bb52263fb3dd772527df4234ec74c83007ac8c489ce01cf968c32d75d081.zip
+[2026-04-23 10:18:07] [XML] 📄 OK: b8c37e39cb4587a7ffdeb01bb69265edd956bb52263fb3dd772527df4234ec74c83007ac8c489ce01cf968c32d75d081.xml
+[2026-04-23 10:18:07] [SAVE] 📁 Guardado en iva_0: b8c37e39cb4587a7ffdeb01bb69265edd956bb52263fb3dd772527df4234ec74c83007ac8c489ce01cf968c32d75d081.xml
+[2026-04-23 10:18:07] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:18:07] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:18:07] [ZIP] [10/10] ➡️ d4e7ba82903aa439e363de7a34bd8dcc9732e82601b28694fe7614324d7c4c163fa62ebcb6449e802ad25e4197e41e00.zip
+[2026-04-23 10:18:07] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:18:07] [UNZIP] ✔ Extraído: d4e7ba82903aa439e363de7a34bd8dcc9732e82601b28694fe7614324d7c4c163fa62ebcb6449e802ad25e4197e41e00.zip
+[2026-04-23 10:18:07] [XML] 📄 OK: d4e7ba82903aa439e363de7a34bd8dcc9732e82601b28694fe7614324d7c4c163fa62ebcb6449e802ad25e4197e41e00.xml
+[2026-04-23 10:18:07] [SAVE] 📁 Guardado en iva_0: d4e7ba82903aa439e363de7a34bd8dcc9732e82601b28694fe7614324d7c4c163fa62ebcb6449e802ad25e4197e41e00.xml
+[2026-04-23 10:18:07] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:18:07] [ZIP] ⏱ Tiempo ZIP: 0.04s
+[2026-04-23 10:18:07] [SYSTEM] ✅ Procesamiento finalizado en 0.35s
+[2026-04-23 10:22:26] [API] 🌐 POST → https://catalogo-vpfe.dian.gov.co/Document/GetDocumentsPageToken
+[2026-04-23 10:22:26] [API] 📦 start=0 length=10
+[2026-04-23 10:22:26] [DEBUG] Payload keys: ['draw', 'start', 'length', 'DocumentKey', 'SerieAndNumber', 'SenderCode', 'ReceiverCode', 'StartDate', 'EndDate', 'DocumentTypeId', 'Status', 'IsNextPage', 'FilterType', 'blockIndex', 'RadianStatus', '__RequestVerificationToken']
+[2026-04-23 10:22:26] [API] Status Code: 200
+[2026-04-23 10:22:26] [API] ⏱ Tiempo respuesta: 0.26s
+[2026-04-23 10:22:26] [DEBUG] Cookies activas: ['ARRAffinity', 'ARRAffinitySameSite', '__RequestVerificationToken', 'ASP.NET_SessionId']
+[2026-04-23 10:22:26] [DEBUG] HTML preview: <!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DIAN | Acceder</title>
+
+    <meta name="description" content="dian">
+    <meta name="keywords" content="dian" />
+    <meta name="author" content="
+[2026-04-23 10:23:23] [API] 🌐 POST → https://catalogo-vpfe.dian.gov.co/Document/GetDocumentsPageToken
+[2026-04-23 10:23:23] [API] 📦 start=0 length=10
+[2026-04-23 10:23:23] [DEBUG] Payload keys: ['draw', 'start', 'length', 'DocumentKey', 'SerieAndNumber', 'SenderCode', 'ReceiverCode', 'StartDate', 'EndDate', 'DocumentTypeId', 'Status', 'IsNextPage', 'FilterType', 'blockIndex', 'RadianStatus', '__RequestVerificationToken']
+[2026-04-23 10:23:23] [API] Status Code: 200
+[2026-04-23 10:23:23] [API] ⏱ Tiempo respuesta: 0.2s
+[2026-04-23 10:23:23] [DEBUG] Cookies activas: ['ARRAffinity', 'ARRAffinitySameSite', '__RequestVerificationToken', 'ASP.NET_SessionId']
+[2026-04-23 10:23:23] [DEBUG] HTML preview: <!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DIAN | Acceder</title>
+
+    <meta name="description" content="dian">
+    <meta name="keywords" content="dian" />
+    <meta name="author" content="
+[2026-04-23 10:26:38] [API] 🌐 POST → https://catalogo-vpfe.dian.gov.co/Document/GetDocumentsPageToken
+[2026-04-23 10:26:38] [API] 📦 start=0 length=10
+[2026-04-23 10:26:38] [DEBUG] Payload keys: ['draw', 'start', 'length', 'DocumentKey', 'SerieAndNumber', 'SenderCode', 'ReceiverCode', 'StartDate', 'EndDate', 'DocumentTypeId', 'Status', 'IsNextPage', 'FilterType', 'blockIndex', 'RadianStatus', '__RequestVerificationToken']
+[2026-04-23 10:26:38] [API] Status Code: 200
+[2026-04-23 10:26:38] [API] ⏱ Tiempo respuesta: 0.21s
+[2026-04-23 10:26:38] [DEBUG] Cookies activas: ['ARRAffinity', 'ARRAffinitySameSite', '__RequestVerificationToken', 'ASP.NET_SessionId']
+[2026-04-23 10:26:38] [DEBUG] HTML preview: <!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DIAN | Acceder</title>
+
+    <meta name="description" content="dian">
+    <meta name="keywords" content="dian" />
+    <meta name="author" content="
+[2026-04-23 10:27:55] [API] 🌐 POST → https://catalogo-vpfe.dian.gov.co/Document/GetDocumentsPageToken
+[2026-04-23 10:27:55] [API] 📦 start=0 length=10
+[2026-04-23 10:27:55] [DEBUG] Payload keys: ['draw', 'start', 'length', 'DocumentKey', 'SerieAndNumber', 'SenderCode', 'ReceiverCode', 'StartDate', 'EndDate', 'DocumentTypeId', 'Status', 'IsNextPage', 'FilterType', 'blockIndex', 'RadianStatus', '__RequestVerificationToken']
+[2026-04-23 10:27:55] [API] Status Code: 200
+[2026-04-23 10:27:55] [API] ⏱ Tiempo respuesta: 0.43s
+[2026-04-23 10:27:55] [DEBUG] Final URL: https://catalogo-vpfe.dian.gov.co/User/Login
+[2026-04-23 10:27:55] [DEBUG] History: [302]
+[2026-04-23 10:27:55] [DEBUG] Cookies activas: ['ARRAffinity', 'ARRAffinitySameSite', '__RequestVerificationToken', 'ASP.NET_SessionId']
+[2026-04-23 10:27:55] [DEBUG] HTML preview: <!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DIAN | Acceder</title>
+
+    <meta name="description" content="dian">
+    <meta name="keywords" content="dian" />
+    <meta name="author" content="Gosocket Corp SpA">
+    <link rel="shortcut icon" href="/Content/img/favicon_dian.ico">
+
+    <lin
+[2026-04-23 10:29:50] [API] 🌐 POST → https://catalogo-vpfe.dian.gov.co/Document/GetDocumentsPageToken
+[2026-04-23 10:29:50] [API] 📦 start=0 length=10
+[2026-04-23 10:29:50] [DEBUG] Payload keys: ['draw', 'start', 'length', 'DocumentKey', 'SerieAndNumber', 'SenderCode', 'ReceiverCode', 'StartDate', 'EndDate', 'DocumentTypeId', 'Status', 'IsNextPage', 'FilterType', 'blockIndex', 'RadianStatus', '__RequestVerificationToken']
+[2026-04-23 10:29:50] [API] Status Code: 200
+[2026-04-23 10:29:50] [API] ⏱ Tiempo respuesta: 0.26s
+[2026-04-23 10:29:50] [DEBUG] Final URL: https://catalogo-vpfe.dian.gov.co/User/Login
+[2026-04-23 10:29:50] [DEBUG] History: [302]
+[2026-04-23 10:29:50] [DEBUG] Cookies activas: ['ARRAffinity', 'ARRAffinitySameSite', '__RequestVerificationToken', 'ASP.NET_SessionId']
+[2026-04-23 10:29:50] [DEBUG] HTML preview: <!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DIAN | Acceder</title>
+
+    <meta name="description" content="dian">
+    <meta name="keywords" content="dian" />
+    <meta name="author" content="Gosocket Corp SpA">
+    <link rel="shortcut icon" href="/Content/img/favicon_dian.ico">
+
+    <lin
+[2026-04-23 10:30:21] [API] 🌐 POST → https://catalogo-vpfe.dian.gov.co/Document/GetDocumentsPageToken
+[2026-04-23 10:30:21] [API] 📦 start=0 length=10
+[2026-04-23 10:30:21] [DEBUG] Payload keys: ['draw', 'start', 'length', 'DocumentKey', 'SerieAndNumber', 'SenderCode', 'ReceiverCode', 'StartDate', 'EndDate', 'DocumentTypeId', 'Status', 'IsNextPage', 'FilterType', 'blockIndex', 'RadianStatus', '__RequestVerificationToken']
+[2026-04-23 10:30:22] [API] Status Code: 200
+[2026-04-23 10:30:22] [API] ⏱ Tiempo respuesta: 1.22s
+[2026-04-23 10:30:22] [DEBUG] Final URL: https://catalogo-vpfe.dian.gov.co/Document/GetDocumentsPageToken
+[2026-04-23 10:30:22] [DEBUG] History: []
+[2026-04-23 10:30:22] [DEBUG] Cookies activas: ['ARRAffinity', 'ARRAffinitySameSite', '__RequestVerificationToken', '.AspNet.ApplicationCookie', 'ASP.NET_SessionId']
+[2026-04-23 10:30:22] [DEBUG] Response type: dict | keys: ['draw', 'start', 'recordsTotal', 'recordsFiltered', 'data']
+[2026-04-23 10:30:25] [DOWNLOAD] ✔ C:\Users\User\Downloads\DIAN\DIAN\BACKEND\storage\zip\49640851db0b9ca9da177b4e639712815a051c78e7d5b398382d7b3a0555cd5bd48a38067b5cbb93684488a2dedee596.zip (59031 bytes) en 2.77s
+[2026-04-23 10:30:28] [DOWNLOAD] ✔ C:\Users\User\Downloads\DIAN\DIAN\BACKEND\storage\zip\099a25e2096c360c894eb0c849dcfc1399ba6c5cde0abda096c307e8d84655901a5181816cc51bea9638fa1554994f98.zip (59188 bytes) en 2.96s
+[2026-04-23 10:30:30] [DOWNLOAD] ✔ C:\Users\User\Downloads\DIAN\DIAN\BACKEND\storage\zip\94ce5421bfced6da8ed0c88d7692685dc8660c12a1783a9b9b25d6753d69883a2b74450b8a1c31a7675aa102c3c4a076.zip (59188 bytes) en 2.19s
+[2026-04-23 10:30:33] [DOWNLOAD] ✔ C:\Users\User\Downloads\DIAN\DIAN\BACKEND\storage\zip\d4e7ba82903aa439e363de7a34bd8dcc9732e82601b28694fe7614324d7c4c163fa62ebcb6449e802ad25e4197e41e00.zip (59102 bytes) en 3.4s
+[2026-04-23 10:30:35] [DOWNLOAD] ✔ C:\Users\User\Downloads\DIAN\DIAN\BACKEND\storage\zip\8b8ab0acee981a205dadfa7fea30243139985595e2d420e3e0e5f69f8e2296f737d3640b1a103821cf824178dd323d0f.zip (59127 bytes) en 2.02s
+[2026-04-23 10:30:38] [DOWNLOAD] ✔ C:\Users\User\Downloads\DIAN\DIAN\BACKEND\storage\zip\65be35e6c5c457ea9af956527d2b104695b48a17b900785b754df6aaa09e08cc3b5ecd15796a5727f8baa4bf4e31dd64.zip (59130 bytes) en 2.31s
+[2026-04-23 10:30:40] [DOWNLOAD] ✔ C:\Users\User\Downloads\DIAN\DIAN\BACKEND\storage\zip\b8c37e39cb4587a7ffdeb01bb69265edd956bb52263fb3dd772527df4234ec74c83007ac8c489ce01cf968c32d75d081.zip (59050 bytes) en 2.15s
+[2026-04-23 10:30:42] [DOWNLOAD] ✔ C:\Users\User\Downloads\DIAN\DIAN\BACKEND\storage\zip\ac5ff700ed6d5618c44d31f32f7a5ca44a5df4f61eca5096ee0bbe5690920fdbba47b916307f38ba279a41dc8f935c9a.zip (59144 bytes) en 2.17s
+[2026-04-23 10:30:44] [DOWNLOAD] ✔ C:\Users\User\Downloads\DIAN\DIAN\BACKEND\storage\zip\1e64e47c435d4059eb69e7447b0a7b498b9812bf95630b1423b8d365019524563f94db44771caabf0e152104a751f4f5.zip (59135 bytes) en 2.22s
+[2026-04-23 10:30:48] [DOWNLOAD] ✔ C:\Users\User\Downloads\DIAN\DIAN\BACKEND\storage\zip\17b6fc56e5ac0a01c1682d5222809a992a89fad88089c5bc1c4eb11153b212006adebc020e83cb544e3aff02968978e5.zip (59091 bytes) en 4.3s
+[2026-04-23 10:30:48] [SYSTEM] 🚀 Iniciando procesamiento ZIP → XML
+[2026-04-23 10:30:48] [SYNC] Origen: storage\zip
+[2026-04-23 10:30:48] [SYNC] Destino: C:\dian\zip
+[2026-04-23 10:30:48] [SYSTEM] 📦 ZIPs encontrados en destino: 10
+[2026-04-23 10:30:48] [ZIP] [1/10] ➡️ 099a25e2096c360c894eb0c849dcfc1399ba6c5cde0abda096c307e8d84655901a5181816cc51bea9638fa1554994f98.zip
+[2026-04-23 10:30:48] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:30:48] [UNZIP] ✔ Extraído: 099a25e2096c360c894eb0c849dcfc1399ba6c5cde0abda096c307e8d84655901a5181816cc51bea9638fa1554994f98.zip
+[2026-04-23 10:30:48] [XML] 📄 OK: 099a25e2096c360c894eb0c849dcfc1399ba6c5cde0abda096c307e8d84655901a5181816cc51bea9638fa1554994f98.xml
+[2026-04-23 10:30:48] [SAVE] 📁 Guardado en iva_0: 099a25e2096c360c894eb0c849dcfc1399ba6c5cde0abda096c307e8d84655901a5181816cc51bea9638fa1554994f98.xml
+[2026-04-23 10:30:48] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:30:48] [ZIP] ⏱ Tiempo ZIP: 0.05s
+[2026-04-23 10:30:48] [ZIP] [2/10] ➡️ 17b6fc56e5ac0a01c1682d5222809a992a89fad88089c5bc1c4eb11153b212006adebc020e83cb544e3aff02968978e5.zip
+[2026-04-23 10:30:48] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:30:48] [UNZIP] ✔ Extraído: 17b6fc56e5ac0a01c1682d5222809a992a89fad88089c5bc1c4eb11153b212006adebc020e83cb544e3aff02968978e5.zip
+[2026-04-23 10:30:48] [XML] 📄 OK: 17b6fc56e5ac0a01c1682d5222809a992a89fad88089c5bc1c4eb11153b212006adebc020e83cb544e3aff02968978e5.xml
+[2026-04-23 10:30:48] [SAVE] 📁 Guardado en iva_0: 17b6fc56e5ac0a01c1682d5222809a992a89fad88089c5bc1c4eb11153b212006adebc020e83cb544e3aff02968978e5.xml
+[2026-04-23 10:30:48] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:30:48] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:30:48] [ZIP] [3/10] ➡️ 1e64e47c435d4059eb69e7447b0a7b498b9812bf95630b1423b8d365019524563f94db44771caabf0e152104a751f4f5.zip
+[2026-04-23 10:30:48] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:30:48] [UNZIP] ✔ Extraído: 1e64e47c435d4059eb69e7447b0a7b498b9812bf95630b1423b8d365019524563f94db44771caabf0e152104a751f4f5.zip
+[2026-04-23 10:30:48] [XML] 📄 OK: 1e64e47c435d4059eb69e7447b0a7b498b9812bf95630b1423b8d365019524563f94db44771caabf0e152104a751f4f5.xml
+[2026-04-23 10:30:48] [SAVE] 📁 Guardado en iva_0: 1e64e47c435d4059eb69e7447b0a7b498b9812bf95630b1423b8d365019524563f94db44771caabf0e152104a751f4f5.xml
+[2026-04-23 10:30:48] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:30:48] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:30:48] [ZIP] [4/10] ➡️ 49640851db0b9ca9da177b4e639712815a051c78e7d5b398382d7b3a0555cd5bd48a38067b5cbb93684488a2dedee596.zip
+[2026-04-23 10:30:48] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:30:48] [UNZIP] ✔ Extraído: 49640851db0b9ca9da177b4e639712815a051c78e7d5b398382d7b3a0555cd5bd48a38067b5cbb93684488a2dedee596.zip
+[2026-04-23 10:30:48] [XML] 📄 OK: 49640851db0b9ca9da177b4e639712815a051c78e7d5b398382d7b3a0555cd5bd48a38067b5cbb93684488a2dedee596.xml
+[2026-04-23 10:30:48] [SAVE] 📁 Guardado en iva_0: 49640851db0b9ca9da177b4e639712815a051c78e7d5b398382d7b3a0555cd5bd48a38067b5cbb93684488a2dedee596.xml
+[2026-04-23 10:30:48] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:30:49] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:30:49] [ZIP] [5/10] ➡️ 65be35e6c5c457ea9af956527d2b104695b48a17b900785b754df6aaa09e08cc3b5ecd15796a5727f8baa4bf4e31dd64.zip
+[2026-04-23 10:30:49] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:30:49] [UNZIP] ✔ Extraído: 65be35e6c5c457ea9af956527d2b104695b48a17b900785b754df6aaa09e08cc3b5ecd15796a5727f8baa4bf4e31dd64.zip
+[2026-04-23 10:30:49] [XML] 📄 OK: 65be35e6c5c457ea9af956527d2b104695b48a17b900785b754df6aaa09e08cc3b5ecd15796a5727f8baa4bf4e31dd64.xml
+[2026-04-23 10:30:49] [SAVE] 📁 Guardado en iva_0: 65be35e6c5c457ea9af956527d2b104695b48a17b900785b754df6aaa09e08cc3b5ecd15796a5727f8baa4bf4e31dd64.xml
+[2026-04-23 10:30:49] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:30:49] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:30:49] [ZIP] [6/10] ➡️ 8b8ab0acee981a205dadfa7fea30243139985595e2d420e3e0e5f69f8e2296f737d3640b1a103821cf824178dd323d0f.zip
+[2026-04-23 10:30:49] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:30:49] [UNZIP] ✔ Extraído: 8b8ab0acee981a205dadfa7fea30243139985595e2d420e3e0e5f69f8e2296f737d3640b1a103821cf824178dd323d0f.zip
+[2026-04-23 10:30:49] [XML] 📄 OK: 8b8ab0acee981a205dadfa7fea30243139985595e2d420e3e0e5f69f8e2296f737d3640b1a103821cf824178dd323d0f.xml
+[2026-04-23 10:30:49] [SAVE] 📁 Guardado en iva_0: 8b8ab0acee981a205dadfa7fea30243139985595e2d420e3e0e5f69f8e2296f737d3640b1a103821cf824178dd323d0f.xml
+[2026-04-23 10:30:49] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:30:49] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:30:49] [ZIP] [7/10] ➡️ 94ce5421bfced6da8ed0c88d7692685dc8660c12a1783a9b9b25d6753d69883a2b74450b8a1c31a7675aa102c3c4a076.zip
+[2026-04-23 10:30:49] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:30:49] [UNZIP] ✔ Extraído: 94ce5421bfced6da8ed0c88d7692685dc8660c12a1783a9b9b25d6753d69883a2b74450b8a1c31a7675aa102c3c4a076.zip
+[2026-04-23 10:30:49] [XML] 📄 OK: 94ce5421bfced6da8ed0c88d7692685dc8660c12a1783a9b9b25d6753d69883a2b74450b8a1c31a7675aa102c3c4a076.xml
+[2026-04-23 10:30:49] [SAVE] 📁 Guardado en iva_0: 94ce5421bfced6da8ed0c88d7692685dc8660c12a1783a9b9b25d6753d69883a2b74450b8a1c31a7675aa102c3c4a076.xml
+[2026-04-23 10:30:49] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:30:49] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:30:49] [ZIP] [8/10] ➡️ ac5ff700ed6d5618c44d31f32f7a5ca44a5df4f61eca5096ee0bbe5690920fdbba47b916307f38ba279a41dc8f935c9a.zip
+[2026-04-23 10:30:49] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:30:49] [UNZIP] ✔ Extraído: ac5ff700ed6d5618c44d31f32f7a5ca44a5df4f61eca5096ee0bbe5690920fdbba47b916307f38ba279a41dc8f935c9a.zip
+[2026-04-23 10:30:49] [XML] 📄 OK: ac5ff700ed6d5618c44d31f32f7a5ca44a5df4f61eca5096ee0bbe5690920fdbba47b916307f38ba279a41dc8f935c9a.xml
+[2026-04-23 10:30:49] [SAVE] 📁 Guardado en iva_0: ac5ff700ed6d5618c44d31f32f7a5ca44a5df4f61eca5096ee0bbe5690920fdbba47b916307f38ba279a41dc8f935c9a.xml
+[2026-04-23 10:30:49] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:30:49] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:30:49] [ZIP] [9/10] ➡️ b8c37e39cb4587a7ffdeb01bb69265edd956bb52263fb3dd772527df4234ec74c83007ac8c489ce01cf968c32d75d081.zip
+[2026-04-23 10:30:49] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:30:49] [UNZIP] ✔ Extraído: b8c37e39cb4587a7ffdeb01bb69265edd956bb52263fb3dd772527df4234ec74c83007ac8c489ce01cf968c32d75d081.zip
+[2026-04-23 10:30:49] [XML] 📄 OK: b8c37e39cb4587a7ffdeb01bb69265edd956bb52263fb3dd772527df4234ec74c83007ac8c489ce01cf968c32d75d081.xml
+[2026-04-23 10:30:49] [SAVE] 📁 Guardado en iva_0: b8c37e39cb4587a7ffdeb01bb69265edd956bb52263fb3dd772527df4234ec74c83007ac8c489ce01cf968c32d75d081.xml
+[2026-04-23 10:30:49] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:30:49] [ZIP] ⏱ Tiempo ZIP: 0.04s
+[2026-04-23 10:30:49] [ZIP] [10/10] ➡️ d4e7ba82903aa439e363de7a34bd8dcc9732e82601b28694fe7614324d7c4c163fa62ebcb6449e802ad25e4197e41e00.zip
+[2026-04-23 10:30:49] [UNZIP] 📦 Archivos en ZIP: 2
+[2026-04-23 10:30:49] [UNZIP] ✔ Extraído: d4e7ba82903aa439e363de7a34bd8dcc9732e82601b28694fe7614324d7c4c163fa62ebcb6449e802ad25e4197e41e00.zip
+[2026-04-23 10:30:49] [XML] 📄 OK: d4e7ba82903aa439e363de7a34bd8dcc9732e82601b28694fe7614324d7c4c163fa62ebcb6449e802ad25e4197e41e00.xml
+[2026-04-23 10:30:49] [SAVE] 📁 Guardado en iva_0: d4e7ba82903aa439e363de7a34bd8dcc9732e82601b28694fe7614324d7c4c163fa62ebcb6449e802ad25e4197e41e00.xml
+[2026-04-23 10:30:49] [ZIP] 📄 XML procesados: 1
+[2026-04-23 10:30:49] [ZIP] ⏱ Tiempo ZIP: 0.03s
+[2026-04-23 10:30:49] [SYSTEM] ✅ Procesamiento finalizado en 0.35s
+[2026-04-23 10:30:49] [SYSTEM] ✅ PIPELINE COMPLETADO
+[2026-04-23 10:30:49] [SYSTEM] 📊 Descargados: 10
+[2026-04-23 10:30:49] [SYSTEM] 📊 Procesados: 10
