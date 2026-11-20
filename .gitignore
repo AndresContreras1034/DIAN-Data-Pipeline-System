@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+BACKEND/state/cookies.json
+BACKEND/cookies.json
+cookies.json
+
+BACKEND/storage/
+storage/
+temp/
+
+logs/
+*.log
+
+*.zip
